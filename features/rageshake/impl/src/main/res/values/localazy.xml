@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-  <string name="screen_bug_report_attach_screenshot">"Attach screenshot"</string>
-  <string name="screen_bug_report_contact_me">"You may contact me if you have any follow up questions."</string>
-  <string name="screen_bug_report_contact_me_title">"Contact me"</string>
-  <string name="screen_bug_report_edit_screenshot">"Edit screenshot"</string>
-  <string name="screen_bug_report_editor_description">"Please describe the problem. What did you do? What did you expect to happen? What actually happened. Please go into as much detail as you can."</string>
-  <string name="screen_bug_report_editor_placeholder">"Describe the problem…"</string>
-  <string name="screen_bug_report_editor_supporting">"If possible, please write the description in English."</string>
-  <string name="screen_bug_report_error_description_too_short">"The description is too short, please provide more details about what happened. Thanks!"</string>
-  <string name="screen_bug_report_include_crash_logs">"Send crash logs"</string>
-  <string name="screen_bug_report_include_logs">"Allow logs"</string>
-  <string name="screen_bug_report_include_logs_error">"Your logs are excessively large so cannot be included in this report, please send them to us another way."</string>
-  <string name="screen_bug_report_include_screenshot">"Send screenshot"</string>
-  <string name="screen_bug_report_logs_description">"Logs will be included with your message to make sure that everything is working properly. To send your message without logs, turn off this setting."</string>
-  <string name="screen_bug_report_rash_logs_alert_title">"%1$s crashed the last time it was used. Would you like to share a crash report with us?"</string>
-  <string name="screen_bug_report_send_notification_settings_description">"If you are having issues with notifications, uploading the notification push rules can help us pinpoint the root cause. Note these rules can contain private information, such as your display name or keywords to be notified for."</string>
-  <string name="screen_bug_report_send_notification_settings_title">"Send notification settings"</string>
-  <string name="screen_bug_report_view_logs">"View logs"</string>
+    <string name="screen_bug_report_attach_screenshot">"צירוף צילום מסך"</string>
+    <string name="screen_bug_report_contact_me">"ניתן ליצור עמי קשר אם יש שאלות המשך."</string>
+    <string name="screen_bug_report_contact_me_title">"יצירת קשר"</string>
+    <string name="screen_bug_report_edit_screenshot">"עריכת צילום מסך"</string>
+    <string name="screen_bug_report_editor_description">"אנא תארו את הבעיה. מה עשיתם? למה ציפיתם שיקרה? מה באמת קרה? אנא פרטו ככל האפשר."</string>
+    <string name="screen_bug_report_editor_placeholder">"תארו את הבעיה…"</string>
+    <string name="screen_bug_report_editor_supporting">"אם אפשר, אנא כתבו את התיאור באנגלית."</string>
+    <string name="screen_bug_report_error_description_too_short">"התיאור קצר מדי. אנא ספקו פרטים נוספים על מה שקרה. תודה!"</string>
+    <string name="screen_bug_report_include_crash_logs">"שליחת יומני קריסה"</string>
+    <string name="screen_bug_report_include_logs">"אישור יומנים"</string>
+    <string name="screen_bug_report_include_logs_error">"היומנים שלכם גדולים מדי ולכן אי אפשר לצרף אותם לדוח זה, אנא שלחו לנו אותם בדרך אחרת."</string>
+    <string name="screen_bug_report_include_screenshot">"שליחת צילום מסך"</string>
+    <string name="screen_bug_report_logs_description">"יומנים יצורפו להודעה שלכם כדי לוודא שהכול עובד כראוי. כדי לשלוח את ההודעה ללא יומנים, בטלו הגדרה זו."</string>
+    <string name="screen_bug_report_rash_logs_alert_title">"%1$s קרס בפעם האחרונה שהשתמשתם בו. האם תרצו לשתף אותנו בדוח קריסה?"</string>
+    <string name="screen_bug_report_send_notification_settings_description">"אם אתם נתקלים בבעיות בהתראות, העלאת כללי הדחיפה של ההתראות יכולה לסייע לנו לאתר את שורש הבעיה. שימו לב: כללים אלה עשויים להכיל מידע פרטי, כגון שמכם המוצג או מילות מפתח שעליהן תרצו לקבל התראה."</string>
+    <string name="screen_bug_report_send_notification_settings_title">"שליחת הגדרות התראות"</string>
+    <string name="screen_bug_report_view_logs">"צפייה ביומנים"</string>
 </resources>

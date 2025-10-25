@@ -1,13 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-  <string name="screen_leave_space_last_admin_info">"%1$s (Admin)"</string>
-  <plurals name="screen_leave_space_submit">
-    <item quantity="one">"Leave %1$d room and space"</item>
-    <item quantity="other">"Leave %1$d rooms and space"</item>
-  </plurals>
-  <string name="screen_leave_space_subtitle">"Select the rooms you’d like to leave which you\'re not the only administrator for:"</string>
-  <string name="screen_leave_space_subtitle_last_admin">"You need to assign another admin for this space before you can leave."</string>
-  <string name="screen_leave_space_subtitle_only_last_admin">"You will not be removed from the following room(s) because you\'re the only administrator:"</string>
-  <string name="screen_leave_space_title">"Leave %1$s?"</string>
-  <string name="screen_leave_space_title_last_admin">"You are the only admin for %1$s"</string>
+    <string name="screen_leave_space_last_admin_info">"%1$s (מנהל)"</string>
+
+    <plurals name="screen_leave_space_submit">
+        <item quantity="one">"עזיבת %1$d חדר ומרחב"</item>
+        <item quantity="other">"עזיבת %1$d חדרים ומרחב"</item>
+    </plurals>
+
+    <string name="screen_leave_space_subtitle">"בחרו את החדרים שתרצו לעזוב, ושאתם לא המנהלים היחידים שלהם:"</string>
+    <string name="screen_leave_space_subtitle_last_admin">"עליכם להקצות מנהל אחר למרחב זה לפני שתוכלו לעזוב."</string>
+    <string name="screen_leave_space_subtitle_only_last_admin">"לא תוסרו מהחדרים הבאים מכיוון שאתם המנהלים היחידים שלהם:"</string>
+    <string name="screen_leave_space_title">"לעזוב את %1$s?"</string>
+    <string name="screen_leave_space_title_last_admin">"אתם המנהלים היחידים של %1$s"</string>
 </resources>

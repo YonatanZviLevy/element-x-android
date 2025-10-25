@@ -1,14 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-  <string name="screen_deactivate_account_confirmation_dialog_content">"Please confirm that you want to deactivate your account. This action cannot be undone."</string>
-  <string name="screen_deactivate_account_delete_all_messages">"Delete all my messages"</string>
-  <string name="screen_deactivate_account_delete_all_messages_notice">"Warning: Future users may see incomplete conversations."</string>
-  <string name="screen_deactivate_account_description">"Deactivating your account is %1$s, it will:"</string>
-  <string name="screen_deactivate_account_description_bold_part">"irreversible"</string>
-  <string name="screen_deactivate_account_list_item_1">"%1$s your account (you can\'t log back in, and your ID can\'t be reused)."</string>
-  <string name="screen_deactivate_account_list_item_1_bold_part">"Permanently disable"</string>
-  <string name="screen_deactivate_account_list_item_2">"Remove you from all chat rooms."</string>
-  <string name="screen_deactivate_account_list_item_3">"Delete your account information from our identity server."</string>
-  <string name="screen_deactivate_account_list_item_4">"Your messages will still be visible to registered users but won’t be available to new or unregistered users if you choose to delete them."</string>
-  <string name="screen_deactivate_account_title">"Deactivate account"</string>
+    <string name="screen_deactivate_account_confirmation_dialog_content">"אנא אשרו את רצונכם לנטרל את חשבונכם. לא ניתן לבטל פעולה זו."</string>    <string name="screen_deactivate_account_delete_all_messages">"מחיקת כל ההודעות שלי"</string>
+    <string name="screen_deactivate_account_delete_all_messages_notice">"אזהרה: משתמשים עתידיים עשויים לראות שיחות לא שלמות."</string>
+    <string name="screen_deactivate_account_description">"נטרול חשבונכם הוא %1$s, והוא יגרום ל:"</string>
+    <string name="screen_deactivate_account_description_bold_part">"בלתי הפיך"</string>
+    <string name="screen_deactivate_account_list_item_1">"%1$s את חשבונכם/ן (לא ניתן להתחבר שוב, ומזהה המשתמש לא ניתן לשימוש חוזר)."</string>
+    <string name="screen_deactivate_account_list_item_1_bold_part">"נטרול לצמיתות"</string>
+    <string name="screen_deactivate_account_list_item_2">"הסרתכם/ן מכל חדרי הצ'אט."</string>
+    <string name="screen_deactivate_account_list_item_3">"מחיקת פרטי החשבון משרת הזהויות שלנו."</string>
+    <string name="screen_deactivate_account_list_item_4">"ההודעות שלכם/ן עדיין יהיו גלויות למשתמשים רשומים, אך לא יהיו זמינות למשתמשים חדשים או לא רשומים אם תבחרו למחוק אותן."</string>
+    <string name="screen_deactivate_account_title">"נטרול חשבון"</string>
 </resources>

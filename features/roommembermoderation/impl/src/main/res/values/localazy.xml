@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-  <string name="screen_bottom_sheet_manage_room_member_ban">"Ban from room"</string>
-  <string name="screen_bottom_sheet_manage_room_member_ban_member_confirmation_action">"Ban"</string>
-  <string name="screen_bottom_sheet_manage_room_member_ban_member_confirmation_description">"They won’t be able to join this room again if invited."</string>
-  <string name="screen_bottom_sheet_manage_room_member_ban_member_confirmation_title">"Are you sure you want to ban this member?"</string>
-  <string name="screen_bottom_sheet_manage_room_member_banning_user">"Banning %1$s"</string>
-  <string name="screen_bottom_sheet_manage_room_member_kick_member_confirmation_action">"Remove"</string>
-  <string name="screen_bottom_sheet_manage_room_member_kick_member_confirmation_description">"They will be able to join this room again if invited."</string>
-  <string name="screen_bottom_sheet_manage_room_member_kick_member_confirmation_title">"Are you sure you want to remove this member?"</string>
-  <string name="screen_bottom_sheet_manage_room_member_member_user_info">"View profile"</string>
-  <string name="screen_bottom_sheet_manage_room_member_remove">"Remove from room"</string>
-  <string name="screen_bottom_sheet_manage_room_member_remove_confirmation_title">"Remove member and ban from joining in the future?"</string>
-  <string name="screen_bottom_sheet_manage_room_member_removing_user">"Removing %1$s…"</string>
-  <string name="screen_bottom_sheet_manage_room_member_unban">"Unban from room"</string>
-  <string name="screen_bottom_sheet_manage_room_member_unban_member_confirmation_action">"Unban"</string>
-  <string name="screen_bottom_sheet_manage_room_member_unban_member_confirmation_description">"They would be able to join the room again if invited"</string>
-  <string name="screen_bottom_sheet_manage_room_member_unban_member_confirmation_title">"Are you sure you want to unban this member?"</string>
-  <string name="screen_bottom_sheet_manage_room_member_unbanning_user">"Unbanning %1$s"</string>
+    <string name="screen_bottom_sheet_manage_room_member_ban">"חסימה מהחדר"</string>
+    <string name="screen_bottom_sheet_manage_room_member_ban_member_confirmation_action">"חסימה"</string>
+    <string name="screen_bottom_sheet_manage_room_member_ban_member_confirmation_description">"הם לא יוכלו להצטרף שוב לחדר זה אם יוזמנו."</string>
+    <string name="screen_bottom_sheet_manage_room_member_ban_member_confirmation_title">"האם אתם בטוחים שברצונכם לחסום חבר זה?"</string>
+    <string name="screen_bottom_sheet_manage_room_member_banning_user">"חוסמים את %1$s"</string>
+    <string name="screen_bottom_sheet_manage_room_member_kick_member_confirmation_action">"הסרה"</string>
+    <string name="screen_bottom_sheet_manage_room_member_kick_member_confirmation_description">"הם יוכלו להצטרף שוב לחדר זה אם יוזמנו."</string>
+    <string name="screen_bottom_sheet_manage_room_member_kick_member_confirmation_title">"האם אתם בטוחים שברצונכם להסיר חבר זה?"</string>
+    <string name="screen_bottom_sheet_manage_room_member_member_user_info">"צפייה בפרופיל"</string>
+    <string name="screen_bottom_sheet_manage_room_member_remove">"הסרה מהחדר"</string>
+    <string name="screen_bottom_sheet_manage_room_member_remove_confirmation_title">"להסיר את החבר ולחסום הצטרפות עתידית?"</string>
+    <string name="screen_bottom_sheet_manage_room_member_removing_user">"מסירים את %1$s…"</string>
+    <string name="screen_bottom_sheet_manage_room_member_unban">"ביטול חסימה מהחדר"</string>
+    <string name="screen_bottom_sheet_manage_room_member_unban_member_confirmation_action">"בטל חסימה"</string>
+    <string name="screen_bottom_sheet_manage_room_member_unban_member_confirmation_description">"הם יוכלו להצטרף שוב לחדר אם יוזמנו"</string>
+    <string name="screen_bottom_sheet_manage_room_member_unban_member_confirmation_title">"האם אתם בטוחים שברצונכם לבטל את חסימת החבר הזה?"</string>
+    <string name="screen_bottom_sheet_manage_room_member_unbanning_user">"מבטלים חסימה ל־%1$s"</string>
 </resources>

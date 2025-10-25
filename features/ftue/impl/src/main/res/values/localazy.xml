@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-  <string name="screen_identity_confirmation_cannot_confirm">"Can\'t confirm?"</string>
-  <string name="screen_identity_confirmation_create_new_recovery_key">"Create a new recovery key"</string>
-  <string name="screen_identity_confirmation_subtitle">"Verify this device to set up secure messaging."</string>
-  <string name="screen_identity_confirmation_title">"Confirm your identity"</string>
-  <string name="screen_identity_confirmation_use_another_device">"Use another device"</string>
-  <string name="screen_identity_confirmation_use_recovery_key">"Use recovery key"</string>
-  <string name="screen_identity_confirmed_subtitle">"Now you can read or send messages securely, and anyone you chat with can also trust this device."</string>
-  <string name="screen_identity_confirmed_title">"Device verified"</string>
-  <string name="screen_identity_use_another_device">"Use another device"</string>
-  <string name="screen_identity_waiting_on_other_device">"Waiting on other device…"</string>
-  <string name="screen_notification_optin_subtitle">"You can change your settings later."</string>
-  <string name="screen_notification_optin_title">"Allow notifications and never miss a message"</string>
-  <string name="screen_session_verification_enter_recovery_key">"Enter recovery key"</string>
+    <string name="screen_identity_confirmation_cannot_confirm">"לא ניתן לאשר?"</string>
+    <string name="screen_identity_confirmation_create_new_recovery_key">"יצירת מפתח שחזור חדש"</string>
+    <string name="screen_identity_confirmation_subtitle">"אימות מכשיר זה להגדרת הודעות מאובטחות."</string>
+    <string name="screen_identity_confirmation_title">"אישור הזהות"</string>
+    <string name="screen_identity_confirmation_use_another_device">"שימוש במכשיר אחר"</string>
+    <string name="screen_identity_confirmation_use_recovery_key">"שימוש במפתח שחזור"</string>
+    <string name="screen_identity_confirmed_subtitle">"כעת ניתן לקרוא ולשלוח הודעות באופן מאובטח, וכל מי שמשוחח איתכם/ן יכול גם לסמוך על מכשיר זה."</string>
+    <string name="screen_identity_confirmed_title">"המכשיר אומת"</string>
+    <string name="screen_identity_use_another_device">"שימוש במכשיר אחר"</string>
+    <string name="screen_identity_waiting_on_other_device">"ממתינים למכשיר האחר…"</string>
+    <string name="screen_notification_optin_subtitle">"ניתן לשנות את ההגדרות מאוחר יותר."</string>
+    <string name="screen_notification_optin_title">"אישור התראות כדי לא לפספס אף הודעה"</string>
+    <string name="screen_session_verification_enter_recovery_key">"הזנת מפתח שחזור"</string>
 </resources>

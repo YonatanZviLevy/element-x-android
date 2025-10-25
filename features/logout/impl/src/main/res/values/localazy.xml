@@ -1,18 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-  <string name="screen_signout_confirmation_dialog_content">"Are you sure you want to sign out?"</string>
-  <string name="screen_signout_confirmation_dialog_submit">"Sign out"</string>
-  <string name="screen_signout_confirmation_dialog_title">"Sign out"</string>
-  <string name="screen_signout_in_progress_dialog_content">"Signing out…"</string>
-  <string name="screen_signout_key_backup_disabled_subtitle">"You are about to sign out of your last session. If you sign out now, you will lose access to your encrypted messages."</string>
-  <string name="screen_signout_key_backup_disabled_title">"You have turned off backup"</string>
-  <string name="screen_signout_key_backup_offline_subtitle">"Your keys were still being backed up when you went offline. Reconnect so that your keys can be backed up before signing out."</string>
-  <string name="screen_signout_key_backup_offline_title">"Your keys are still being backed up"</string>
-  <string name="screen_signout_key_backup_ongoing_subtitle">"Please wait for this to complete before signing out."</string>
-  <string name="screen_signout_key_backup_ongoing_title">"Your keys are still being backed up"</string>
-  <string name="screen_signout_preference_item">"Sign out"</string>
-  <string name="screen_signout_recovery_disabled_subtitle">"You are about to sign out of your last session. If you sign out now, you\'ll lose access to your encrypted messages."</string>
-  <string name="screen_signout_recovery_disabled_title">"Recovery not set up"</string>
-  <string name="screen_signout_save_recovery_key_subtitle">"You are about to sign out of your last session. If you sign out now, you might lose access to your encrypted messages."</string>
-  <string name="screen_signout_save_recovery_key_title">"Have you saved your recovery key?"</string>
+    <string name="screen_signout_confirmation_dialog_content">"האם אתם בטוחים שברצונכם להתנתק?"</string>
+    <string name="screen_signout_confirmation_dialog_submit">"יציאה מהחשבון"</string>
+    <string name="screen_signout_confirmation_dialog_title">"יציאה מהחשבון"</string>
+    <string name="screen_signout_in_progress_dialog_content">"מבצעים יציאה מהחשבון…"</string>
+
+    <string name="screen_signout_key_backup_disabled_subtitle">"אתם עומדים להתנתק מהסשן האחרון שלכם. אם תתנתקו כעת, תאבדו גישה להודעות המוצפנות שלכם."</string>
+    <string name="screen_signout_key_backup_disabled_title">"גיבוי מפתחות כבוי"</string>
+    <string name="screen_signout_key_backup_offline_subtitle">"המפתחות שלכם עדיין גובו כשיצאתם למצב לא מקוון. אנא התחברו מחדש כדי שניתן יהיה לגבות את המפתחות לפני היציאה."</string>
+    <string name="screen_signout_key_backup_offline_title">"המפתחות שלכם עדיין מגובים"</string>
+    <string name="screen_signout_key_backup_ongoing_subtitle">"אנא המתינו עד להשלמת הגיבוי לפני היציאה מהחשבון."</string>
+    <string name="screen_signout_key_backup_ongoing_title">"המפתחות שלכם עדיין מגובים"</string>
+
+    <string name="screen_signout_preference_item">"יציאה מהחשבון"</string>
+    <string name="screen_signout_recovery_disabled_subtitle">"אתם עומדים להתנתק מהסשן האחרון שלכם. אם תתנתקו כעת, תאבדו גישה להודעות המוצפנות שלכם."</string>
+    <string name="screen_signout_recovery_disabled_title">"שחזור לא הוגדר"</string>
+    <string name="screen_signout_save_recovery_key_subtitle">"אתם עומדים להתנתק מהסשן האחרון שלכם. אם תתנתקו כעת, אתם עלולים לאבד גישה להודעות המוצפנות שלכם."</string>
+    <string name="screen_signout_save_recovery_key_title">"האם שמרתם את מפתח השחזור שלכם?"</string>
 </resources>
